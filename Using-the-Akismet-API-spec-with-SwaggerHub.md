@@ -5,7 +5,8 @@ To use an API schema file in SwaggerHub:
 3. Paste the contents of `spec.yml` as your Swagger spec and save.
 4. Click "Show UI Docs" on the left vertical bar and you should see something similar to the screenshot below.
 
-![SwaggerHub Docs Screenshot](./assets/images/swaggerhub.png)
+<img width="1498" alt="swaggerhub" src="https://github.com/Automattic/akismet-api/assets/17325/553907a8-7e03-4c54-8396-df3d1c5e9aa3">
+
 
 Depending on if you set the "Auto Mock API" on or off when you created the API, you might see one or two servers available for you to use. Make sure you select the one that has `rest.akismet.com` in the domain as the other one is SwaggerHub's own mock server.
 
