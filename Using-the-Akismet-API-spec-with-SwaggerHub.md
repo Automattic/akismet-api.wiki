@@ -11,7 +11,4 @@ Depending on if you set the "Auto Mock API" on or off when you created the API, 
 
 That's it! You can now execute any endpoints from the SwaggerHub documentation without having written a single line of code.
 
-You can also export generated code and documentation using the 'Export' menu on the top right.
-
-<img width="595" alt="Screenshot 2023-07-20 at 12 13 31 PM" src="https://github.com/Automattic/akismet-api/assets/17325/0e96b2fc-2be0-42ef-986d-3fc2166ab7f8">
 
